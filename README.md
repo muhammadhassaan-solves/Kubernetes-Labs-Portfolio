@@ -1,4 +1,4 @@
-# K8s-Labs-Portfolio 
+# Kubernetes Labs Portfolio 
 
 **Practical Kubernetes experience with fully documented labs on GitHub.**
 
